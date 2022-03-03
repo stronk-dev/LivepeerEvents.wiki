@@ -1,7 +1,5 @@
-// Export a summary of known data for displaying on Grafana dashboard<br>
-// Currently includes: top 200 coin data, gas fees and contract event costs on L1 and L2<br>
-// NOTE: will be deprecated in the future in favor of a prometheus endpoint<br>
-URL: https://nframe.nl/api/livepeer/grafana<br>
+// Export raw top 200 coin data<br>
+URL: https://nframe.nl/api/livepeer/cmc<br>
 RETURN VALUES:<br>
   {
   "status":{

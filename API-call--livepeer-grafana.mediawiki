@@ -1,9 +1,9 @@
-// Export a summary of known data for displaying on Grafana dashboard
-// Currently includes: top 200 coin data, gas fees and contract event costs on L1 and L2
-// NOTE: will be deprecated in the future in favor of a prometheus endpoint
-URL: https://nframe.nl/api/livepeer/grafana
-RETURN VALUES:
-{
+// Export a summary of known data for displaying on Grafana dashboard<br>
+// Currently includes: top 200 coin data, gas fees and contract event costs on L1 and L2<br>
+// NOTE: will be deprecated in the future in favor of a prometheus endpoint<br>
+URL: https://nframe.nl/api/livepeer/grafana<br>
+RETURN VALUES:<br>
+  {
    "timestamp":1646325893854,                         // new Date().getTime(); => time in milliseconds of API call
    "cmcTime":1646325705669,                           // new Date().getTime(); => time in milliseconds since last time coin data got updated
    "blockchainTime":1646325893854,                    // new Date().getTime(); => time in milliseconds since last time blockchain data got updated
@@ -36,4 +36,4 @@ RETURN VALUES:
       ...
       and so on
       ...
-}
+  }

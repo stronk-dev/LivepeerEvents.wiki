@@ -2,146 +2,38 @@
 // Currently includes: top 200 coin data, gas fees and contract event costs on L1 and L2<br>
 // NOTE: will be deprecated in the future in favor of a prometheus endpoint<br>
 URL: https://nframe.nl/api/livepeer/grafana<br>
-RETURN VALUES:<br>
+RETURN VALUES:
   {
-  "status":{
-    "timestamp":"2022-03-03T16:58:30.864Z",
-    "error_code":0,
-    "error_message":null,
-    "elapsed":35,
-    "credit_count":1,
-    "notice":null,
-    "total_count":9559
-  },
-  "data":[
-    {
-      "id":1,
-      "name":"Bitcoin",
-      "symbol":"BTC",
-      "slug":"bitcoin",
-      "num_market_pairs":9211,
-      "date_added":"2013-04-28T00:00:00.000Z",
-      "tags":[
-        "mineable",
-        "pow",
-        "sha-256",
-        "store-of-value",
-        "state-channel",
-        "coinbase-ventures-portfolio",
-        "three-arrows-capital-portfolio",
-        "polychain-capital-portfolio",
-        "binance-labs-portfolio",
-        "blockchain-capital-portfolio",
-        "boostvc-portfolio",
-        "cms-holdings-portfolio",
-        "dcg-portfolio",
-        "dragonfly-capital-portfolio",
-        "electric-capital-portfolio",
-        "fabric-ventures-portfolio",
-        "framework-ventures-portfolio",
-        "galaxy-digital-portfolio",
-        "huobi-capital-portfolio",
-        "alameda-research-portfolio",
-        "a16z-portfolio",
-        "1confirmation-portfolio",
-        "winklevoss-capital-portfolio",
-        "usv-portfolio",
-        "placeholder-ventures-portfolio",
-        "pantera-capital-portfolio",
-        "multicoin-capital-portfolio",
-        "paradigm-portfolio"
-      ],
-      "max_supply":21000000,
-      "circulating_supply":18973475,
-      "total_supply":18973475,
-      "platform":null,
-      "cmc_rank":1,
-      "self_reported_circulating_supply":null,
-      "self_reported_market_cap":null,
-      "last_updated":"2022-03-03T16:58:00.000Z",
-      "quote":{
-        "USD":{
-          "price":42445.79314908822,
-          "volume_24h":23034134301.02396,
-          "volume_change_24h":-22.9924,
-          "percent_change_1h":-0.33168144,
-          "percent_change_24h":-4.12361487,
-          "percent_change_7d":17.37990982,
-          "percent_change_30d":8.8333111,
-          "percent_change_60d":-11.06922115,
-          "percent_change_90d":-23.03159481,
-          "market_cap":805344195169.3966,
-          "market_cap_dominance":43.0666,
-          "fully_diluted_market_cap":891361656130.85,
-          "last_updated":"2022-03-03T16:58:00.000Z"
-        }
-      }
-    },
-    {
-      "id":1027,
-      "name":"Ethereum",
-      "symbol":"ETH",
-      "slug":"ethereum",
-      "num_market_pairs":5541,
-      "date_added":"2015-08-07T00:00:00.000Z",
-      "tags":[
-        "mineable",
-        "pow",
-        "smart-contracts",
-        "ethereum-ecosystem",
-        "binance-smart-chain",
-        "coinbase-ventures-portfolio",
-        "three-arrows-capital-portfolio",
-        "polychain-capital-portfolio",
-        "binance-labs-portfolio",
-        "blockchain-capital-portfolio",
-        "boostvc-portfolio",
-        "cms-holdings-portfolio",
-        "dcg-portfolio",
-        "dragonfly-capital-portfolio",
-        "electric-capital-portfolio",
-        "fabric-ventures-portfolio",
-        "framework-ventures-portfolio",
-        "hashkey-capital-portfolio",
-        "kenetic-capital-portfolio",
-        "huobi-capital-portfolio",
-        "alameda-research-portfolio",
-        "a16z-portfolio",
-        "1confirmation-portfolio",
-        "winklevoss-capital-portfolio",
-        "usv-portfolio",
-        "placeholder-ventures-portfolio",
-        "pantera-capital-portfolio",
-        "multicoin-capital-portfolio",
-        "paradigm-portfolio",
-        "injective-ecosystem",
-        "bnb-chain"
-      ],
-      "max_supply":null,
-      "circulating_supply":119809220.249,
-      "total_supply":119809220.249,
-      "platform":null,
-      "cmc_rank":2,
-      "self_reported_circulating_supply":null,
-      "self_reported_market_cap":null,
-      "last_updated":"2022-03-03T16:57:00.000Z",
-      "quote":{
-        "USD":{
-          "price":2823.2819188915964,
-          "volume_24h":12360401924.98775,
-          "volume_change_24h":-29.3281,
-          "percent_change_1h":-0.33089793,
-          "percent_change_24h":-4.87004298,
-          "percent_change_7d":14.47069001,
-          "percent_change_30d":1.09013248,
-          "percent_change_60d":-25.9004943,
-          "percent_change_90d":-34.94309459,
-          "market_cap":338255205245.5026,
-          "market_cap_dominance":18.089,
-          "fully_diluted_market_cap":338255205245.5,
-          "last_updated":"2022-03-03T16:57:00.000Z"
-        }
-      }
-    }
-  ]
+   "timestamp":1646325893854,                         // new Date().getTime(); => time in milliseconds of API call
+   "cmcTime":1646325705669,                           // new Date().getTime(); => time in milliseconds since last time coin data got updated
+   "blockchainTime":1646325893854,                    // new Date().getTime(); => time in milliseconds since last time blockchain data got updated
+   "l1GasFeeInGwei":73.886751968,
+   "l2GasFeeInGwei":0.603588057,
+   "ethPriceInDollar":2824.084189636326,
+   "lptPriceInDollar":25.517054104906016,
+   "redeemRewardCostL1":0.07785351002090601,          // Eth cost of calling reward on layer 1
+   "redeemRewardCostL2":0.000635992889016159,         // Eth cost of calling reward on layer 2
+   "claimTicketCostL1":0.09849421750367862,           // Eth cost of claiming a ticket on layer 1
+   "claimTicketCostL2":0.000804608834267451,          // Eth cost of claiming a ticket on layer 2
+   "withdrawFeeCostL1":0.05090154395853078,           // Eth cost of withdrawing fees on layer 1
+   "withdrawFeeCostL2":0.00041581965911204093,        // Eth cost of withdrawing fees on layer 2
+   "quotes":{                                         // List of top 200 coin data
+      "BTC":{                                         // Sorted by symbol name
+         "price":42519.18792870739,                   // Prices all in dollars
+         "volume_24h":22856503457.577976,
+         "volume_change_24h":-24.0426,
+         "percent_change_1h":-0.64236709,
+         "percent_change_24h":-4.12737291,
+         "percent_change_7d":17.79032976,
+         "percent_change_30d":9.16809115,
+         "percent_change_60d":-10.63872277,
+         "percent_change_90d":-23.35050007,
+         "market_cap":806736749185.6315,
+         "market_cap_dominance":43.0193,
+         "fully_diluted_market_cap":892902946502.86,
+         "last_updated":"2022-03-03T16:40:00.000Z"
+      },
+      ...
+      and so on
+      ...
   }

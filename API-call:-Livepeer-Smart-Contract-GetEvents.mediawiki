@@ -1,0 +1,28 @@
+Returns a list of events which have occurred on the livepeer BondingManager contract <br>
+Note that this only contains data which was catched while the backend was running <br>
+So there might be some events missing <br>
+URL: https://nframe.nl/api/livepeer/quotes<br>
+RETURN VALUES:<br>
+  [
+  {
+    "address":"0x35Bcf3c30594191d53231E4FF333E8A770453e40",
+    "transactionHash":"0xfb702f01882f432451c1f4954486557154c273e1317d0a9e4d624a701e885cff",
+    "transactionUrl":"https://arbiscan.io/tx/0xfb702f01882f432451c1f4954486557154c273e1317d0a9e4d624a701e885cff",
+    "name":"Unbond",
+    "data":{
+      "0":"0x525419FF5707190389bfb5C87c375D710F5fCb0E",
+      "1":"0xDFc452Da1fA53f5DCD1EBc63A3E5f6C5F9139F76",
+      "2":"154",
+      "3":"293003092842433286969",
+      "4":"2490",
+      "delegate":"0x525419FF5707190389bfb5C87c375D710F5fCb0E",
+      "delegator":"0xDFc452Da1fA53f5DCD1EBc63A3E5f6C5F9139F76",
+      "unbondingLockId":"154",
+      "amount":"293003092842433286969",
+      "withdrawRound":"2490"
+    },
+    "blockNumber":5856416,
+    "blockTime":1644585954
+  }
+and so on
+  ]

@@ -1,0 +1,39 @@
+Returns a list of events which have occurred on the livepeer TicketBroker contract <br>
+Note that this only contains data which was catched while the backend was running <br>
+So there might be some events missing <br>
+URL: https://nframe.nl/api/livepeer/quotes<br>
+RETURN VALUES:<br>
+  [
+      "3":"2809008928275267266641492273157198853556841829563079032044702000000000000",
+      "4":"2",
+      "5":"56049733339981259586200868703627976193181931762136820769909004637907219493693",
+      "6":"0x00000000000000000000000000000000000000000000000000000000000009a3d7e8e8940e37e1f02160918b23267d2f1fdf0a54b3d0e26f4a444ad9b1b85c0d",
+      "sender":"0xc3c7c4C8f7061B7d6A72766Eee5359fE4F36e61E",
+      "recipient":"0x9D5611bf0DAdddb4441A709141d9229d7F6b3e47",
+      "faceValue":"82443375720000000",
+      "winProb":"2809008928275267266641492273157198853556841829563079032044702000000000000",
+      "senderNonce":"2",
+      "recipientRand":"56049733339981259586200868703627976193181931762136820769909004637907219493693",
+      "auxData":"0x00000000000000000000000000000000000000000000000000000000000009a3d7e8e8940e37e1f02160918b23267d2f1fdf0a54b3d0e26f4a444ad9b1b85c0d"
+    },
+    "blockNumber":6102013,
+    "blockTime":1644924467
+  },
+  {
+    "address":"0xa8bB618B1520E284046F3dFc448851A1Ff26e41B",
+    "transactionHash":"0xe11dd7cd4818c53e9319a836268f8f9fd5dd6dc868d57d1e20095a99db36b4a7",
+    "transactionUrl":"https://arbiscan.io/tx/0xe11dd7cd4818c53e9319a836268f8f9fd5dd6dc868d57d1e20095a99db36b4a7",
+    "name":"WinningTicketTransfer",
+    "data":{
+      "0":"0xc3c7c4C8f7061B7d6A72766Eee5359fE4F36e61E",
+      "1":"0x525419FF5707190389bfb5C87c375D710F5fCb0E",
+      "2":"83921817240000000",
+      "sender":"0xc3c7c4C8f7061B7d6A72766Eee5359fE4F36e61E",
+      "recipient":"0x525419FF5707190389bfb5C87c375D710F5fCb0E",
+      "amount":"83921817240000000"
+    },
+    "blockNumber":6115236,
+    "blockTime":1644939393
+  },
+and so on
+  ]

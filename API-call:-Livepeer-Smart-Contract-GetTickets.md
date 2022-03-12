@@ -4,7 +4,7 @@ So there might be some events missing <br>
 URL: https://nframe.nl/api/livepeer/quotes<br>
 RETURN VALUES:<br>
   [
-{
+  {
     "address":"0xa8bB618B1520E284046F3dFc448851A1Ff26e41B",
     "transactionHash":"0x30f7d76ac1fad19daa189412382f086e83556ff7c001ee0948e3b5332fe7cc9e",
     "transactionUrl":"https://arbiscan.io/tx/0x30f7d76ac1fad19daa189412382f086e83556ff7c001ee0948e3b5332fe7cc9e",
@@ -44,5 +44,5 @@ RETURN VALUES:<br>
     "blockNumber":7321330,
     "blockTime":1646267991
   },
-and so on
+  and so on
   ]

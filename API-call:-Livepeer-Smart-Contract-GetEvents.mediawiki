@@ -1,7 +1,5 @@
 Returns a list of events which have occurred on the livepeer BondingManager contract <br>
-Note that this only contains data which was catched while the backend was running <br>
-So there might be some events missing <br>
-URL: https://nframe.nl/api/livepeer/quotes<br>
+URL: https://nframe.nl/api/livepeer/getEvents<br>
 RETURN VALUES:<br>
   [
   {

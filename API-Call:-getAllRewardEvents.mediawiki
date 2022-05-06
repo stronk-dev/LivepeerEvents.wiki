@@ -8,6 +8,8 @@ https://nframe.nl/api/livepeer/getAllRewardEvents
     }
   }
 
+If smartUpdate is set to True, returns { noop: true } if no new Events came in since the last Get. Requires the host making the request to be authenticated. In all other cases it returns something like:
+
   [
     {
       "address":"0x9d61ae5875e89036fbf6059f3116d01a22ace3c8",

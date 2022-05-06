@@ -1,0 +1,44 @@
+https://nframe.nl/api/livepeer/getAllDelInfo
+
+  {
+    method: "GET",
+    headers: {
+      "Content-Type": "application/json"
+    }
+  }
+
+  [
+    {
+      "id":"0x353ede16b2e9aa5cfda41de656ad0f15b9eac7d6",
+      "delegate":{
+        "id":"0xd18a02647d99dc9f79afbe0f58f8353178e6141f"
+      },
+      "lastGet":1651740112646
+    },
+    {
+      "id":"0x13c4299cc484c9ee85c7315c18860d6c377c03bf",
+      "delegate":null,
+      "lastGet":1651783812384
+    },
+    {
+      "id":"0x03fba86bae853f19423a11de00cbdf94d1e2454e",
+      "delegate":{
+        "id":"0x10e0a91e652b05e9c7449ff457cf2e96c3037fb7"
+      },
+      "lastGet":1651795101468
+    },
+    {
+      "id":"0x542175f924a05e5a86d075da7f16edd303889132",
+      "delegate":{
+        "id":"0x10b21af759129f32c6064adfb85d3ea2a8c0209c"
+      },
+      "lastGet":1651795106176
+    },
+    {
+      "id":"0x50eba10c6f54a228e022ae5021ddaec2f0dbd3d0",
+      "delegate":{
+        "id":"0xdac817294c0c87ca4fa1895ef4b972eade99f2fd"
+      },
+      "lastGet":1651795111963
+    }
+  ]

@@ -1,0 +1,48 @@
+https://nframe.nl/api/livepeer/getENS/0x847791cbf03be716a7fe9dc8c9affe17bd49ae5e
+
+  {
+    method: "GET",
+    headers: {
+      "Content-Type": "application/json"
+    }
+  }
+
+  {
+    "domain":"captain-chad.eth",
+    "description":"ℹ️ In need of open source contributions?<br/>🌍 Looking for a high performing orchestrator with global coverage?<br/>📈 Or are you simply looking for low commission rates in order to maximize your staking rewards?<br/>🚀 Captain Chad comes to the rescue! Look no further and stake your hard-earned Livepeer tokens with us and join us on our journey to the dark side of the moon. (we have cookies)",
+    "url":"https://nframe.nl",
+    "avatar":{
+      "linkage":[
+        {
+          "type":"name",
+          "content":"captain-chad.eth"
+        },
+        {
+          "type":"erc721",
+          "content":"eip155:1/erc721:0xb3767b2033cf24334095dc82029dbf0e9528039d/1401"
+        },
+        {
+          "type":"owner",
+          "content":"0x847791cBF03be716A7fe9Dc8c9Affe17Bd49Ae5e"
+        },
+        {
+          "type":"metadata-url-base",
+          "content":"https://rocketeer.fans/api/rocketeer/1401"
+        },
+        {
+          "type":"metadata-url",
+          "content":"https://rocketeer.fans/api/rocketeer/1401"
+        },
+        {
+          "type":"metadata",
+          "content":"{\"image\":\"https://storage.googleapis.com/rocketeer-nft.appspot.com/mainnetRocketeers/1401-3.jpg\",\"attributes\":[{\"value\":\"classic\",\"trait_type\":\"helmet\"},{\"value\":\"teku\",\"trait_type\":\"patch\"},{\"value\":\"no\",\"trait_type\":\"backpack\"},{\"trait_type\":\"panel\",\"value\":\"no\"},{\"value\":\"galaxy\",\"trait_type\":\"background\"},{\"value\":4,\"trait_type\":\"background complexity\"},{\"trait_type\":\"outfit color\",\"value\":\"brown\"},{\"value\":\"brown\",\"trait_type\":\"outfit accent color\"},{\"value\":\"green\",\"trait_type\":\"backpack color\"},{\"value\":\"black\",\"trait_type\":\"visor color\"},{\"trait_type\":\"birthday\",\"display_type\":\"date\",\"value\":1636541372},{\"trait_type\":\"edition\",\"value\":\"regular\"},{\"value\":3,\"trait_type\":\"available outfits\"},{\"value\":1647360235934,\"display_type\":\"date\",\"trait_type\":\"last outfit change\"}],\"external_url\":\"https://viewer.rocketeer.fans/?rocketeer=1401\",\"description\":\"Roz Maddie Ard of Uranus is a proud member of the teku guild.\",\"name\":\"Roz Maddie Ard of Uranus\"}"
+        },
+        {
+          "type":"url",
+          "content":"https://storage.googleapis.com/rocketeer-nft.appspot.com/mainnetRocketeers/1401-3.jpg"
+        }
+      ],
+      "url":"https://storage.googleapis.com/rocketeer-nft.appspot.com/mainnetRocketeers/1401-3.jpg"
+    },
+    "timestamp":1651855326613
+  }

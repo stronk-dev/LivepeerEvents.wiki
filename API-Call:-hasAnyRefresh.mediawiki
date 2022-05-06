@@ -1,0 +1,14 @@
+https://nframe.nl/api/livepeer/hasAnyRefresh
+
+  {
+    method: "GET",
+    headers: {
+      "Content-Type": "application/json"
+    }
+  }
+
+Returns {"requiresRefresh": true} if new Events came in since the last update. Requires the host to be a authenticated.
+
+  {
+    "requiresRefresh":false
+  }

@@ -1,0 +1,108 @@
+https://nframe.nl/api/livepeer/prometheus/0x847791cbf03be716a7fe9dc8c9affe17bd49ae5e
+
+  {
+    method: "GET",
+    headers: {
+      "Content-Type": "text/plain; version=0.0.4"
+    }
+  }
+
+  # HELP gas_l1_gwei Gas fees on L1 Ethereum in Gwei.
+  # TYPE gas_l1_gwei gauge
+  gas_l1_gwei 53.834919535
+
+  # HELP gas_l2_gwei Gas fees on L1 Ethereum in Gwei.
+  # TYPE gas_l2_gwei gauge
+  gas_l2_gwei 0.635578593
+
+  # HELP coin_eth_price Price of Ethereum in dollars.
+  # TYPE coin_eth_price gauge
+  coin_eth_price 2701.0581795092085
+
+  # HELP coin_lpt_price Price of the Livepeer token in dollars.
+  # TYPE coin_lpt_price gauge
+  coin_lpt_price 21.667590308441312
+
+  # HELP price_redeem_reward_l1 Cost of redeeming reward on L1.
+  # TYPE price_redeem_reward_l1 gauge
+  price_redeem_reward_l1 0.05672515486007554
+
+  # HELP price_redeem_reward_l2 Cost of redeeming reward on L2.
+  # TYPE price_redeem_reward_l2 gauge
+  price_redeem_reward_l2 0.05672515486007554
+
+  # HELP price_claim_ticket_l1 Cost of claiming a ticket on L1.
+  # TYPE price_claim_ticket_l1 gauge
+  price_claim_ticket_l1 0.07176426264169501
+
+  # HELP price_claim_ticket_l2 Cost of claiming a ticket on L2.
+  # TYPE price_claim_ticket_l2 gauge
+  price_claim_ticket_l2 0.000847253594348499
+
+  # HELP price_withdraw_fees_l1 Cost of withdrawing fees on L1.
+  # TYPE price_withdraw_fees_l1 gauge
+  price_withdraw_fees_l1 0.03708757592161545
+
+  # HELP price_withdraw_fees_l2 Cost of withdrawing fees on L2.
+  # TYPE price_withdraw_fees_l2 gauge
+  price_withdraw_fees_l2 0.00043785835523940897
+
+  # HELP price_stake_fees_l1 Cost of staking on L1.
+  # TYPE price_stake_fees_l1 gauge
+  price_stake_fees_l1 0.0366077452838
+
+  # HELP price_stake_fees_l2 Cost of staking on L2.
+  # TYPE price_stake_fees_l2 gauge
+  price_stake_fees_l2 0.00043219344324
+
+  # HELP price_change_commission_l1 Cost of changing commission rates on L1.
+  # TYPE price_change_commission_l1 gauge
+  price_change_commission_l1 0.0075368887349
+
+  # HELP price_change_commission_l2 Cost of changing commission rates on L2.
+  # TYPE price_change_commission_l2 gauge
+  price_change_commission_l2 0.00008898100301999999
+
+  # HELP price_change_service_uri_l1 Cost of changing service uri on L1.
+  # TYPE price_change_service_uri_l1 gauge
+  price_change_service_uri_l1 0.002745580896285
+
+  # HELP price_change_service_uri_l2 Cost of changing service uri on L2.
+  # TYPE price_change_service_uri_l2 gauge
+  price_change_service_uri_l2 0.000032414508243
+
+  # HELP last_round_reward_eth Total earned fees in Eth from the previous round.
+  # TYPE last_round_reward_eth gauge
+  last_round_reward_eth 0.23221792916
+
+  # HELP last_round_reward_usd Total earned fees in USD from the previous round.
+  # TYPE last_round_reward_usd gauge
+  last_round_reward_usd 619.5016201253383359903914365106729
+
+  # HELP last_round_participation Participation rate of the previous round.
+  # TYPE last_round_participation gauge
+  last_round_participation 0.5035684523658229352673279013592131
+
+  # HELP orchestrator_reward_commission Reward commission rate of this Orchestrator.
+  # TYPE orchestrator_reward_commission gauge
+  orchestrator_reward_commission 8
+
+  # HELP orchestrator_fee_commission Transcoding fee commission rate of this Orchestrator.
+  # TYPE orchestrator_fee_commission gauge
+  orchestrator_fee_commission 90
+
+  # HELP orchestrator_total_stake Total stake of this Orchestrator.
+  # TYPE orchestrator_total_stake gauge
+  orchestrator_total_stake 20436.104495210382668521
+
+  # HELP orchestrator_self_stake Self stake of this Orchestrator.
+  # TYPE orchestrator_self_stake gauge
+  orchestrator_self_stake 0.625581503380086128
+
+  # HELP orchestrator_earned_fees_eth Total transcoding rewards of this Orchestrator in Eth.
+  # TYPE orchestrator_earned_fees_eth counter
+  orchestrator_earned_fees_eth 0.24188696904
+
+  # HELP orchestrator_earned_fees_usd Total transcoding rewards of this Orchestrator in USD.
+  # TYPE orchestrator_earned_fees_usd counter
+  orchestrator_earned_fees_usd 672.9073504937543016192336937633537

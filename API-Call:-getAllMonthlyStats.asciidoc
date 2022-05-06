@@ -1,4 +1,12 @@
 https://nframe.nl/api/livepeer/getAllMonthlyStats
+
+  {
+    method: "POST",
+    body: JSON.stringify({ smartUpdate }),
+    headers: {
+      "Content-Type": "application/json"
+    }
+  }
   
   [
     {
